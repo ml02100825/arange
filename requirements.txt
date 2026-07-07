@@ -1,0 +1,13 @@
+# PyTorch は setup.bat で CUDA 版を別途インストールします
+# (この requirements.txt には含めません)
+transformers>=4.40,<5
+gradio>=4.44
+yt-dlp>=2025.1.1
+librosa>=0.10
+resampy>=0.4
+soundfile>=0.12
+pretty_midi>=0.2.10
+tinysoundfont>=0.3
+imageio-ffmpeg>=0.5
+scipy>=1.11
+numpy<2.3

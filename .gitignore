@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated files
+output/
+assets/*.sf2
+*.wav
+*.mp3
+*.mid
+!tests/data/*.wav
+
+# Model cache
+.cache/
+
+# OS
+Thumbs.db
+.DS_Store
